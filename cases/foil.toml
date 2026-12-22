@@ -1,0 +1,8 @@
+# Unit chord and speed. nu=0.001 m^2/s; box [-4,9] x [-5,5] scaled by far.
+n = 48
+alpha = 12.0
+dt = 0.00125
+end = 1.0
+eta = 0.0025
+far = 1.0
+stride = 10

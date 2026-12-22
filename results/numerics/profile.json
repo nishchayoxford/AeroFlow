@@ -1,0 +1,48 @@
+{
+  "device": "Tesla T4",
+  "workload": "test_foil_parity",
+  "steps": 80,
+  "kernel_span_ns": 169439418,
+  "kernel_count": 1280,
+  "kernel_ns": 164658888,
+  "gemm_pct": 93.43681708818536,
+  "kernels": {
+    "volta_dgemm_64x64_tn": {
+      "calls": 320,
+      "duration_ns": 91658770
+    },
+    "volta_dgemm_64x64_nn": {
+      "calls": 320,
+      "duration_ns": 62193254
+    },
+    "predict": {
+      "calls": 160,
+      "duration_ns": 7761012
+    },
+    "project": {
+      "calls": 160,
+      "duration_ns": 1401954
+    },
+    "rhs": {
+      "calls": 160,
+      "duration_ns": 1276099
+    },
+    "diagonal": {
+      "calls": 160,
+      "duration_ns": 367799
+    }
+  },
+  "copies_during_march": 0,
+  "h2d": {
+    "calls": 11,
+    "bytes": 671752,
+    "duration_ns": 82749
+  },
+  "d2h": {
+    "calls": 5,
+    "bytes": 358768,
+    "duration_ns": 35679
+  },
+  "nx": 117,
+  "ny": 76
+}

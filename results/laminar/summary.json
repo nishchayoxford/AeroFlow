@@ -1,0 +1,39 @@
+{
+  "solver": "pimpleFoam",
+  "openfoam": "v2206",
+  "model": "laminar",
+  "threads": 1,
+  "cells": 7284,
+  "profile": "NACA 0012 TMR sharp",
+  "domain": [
+    [
+      -4,
+      9
+    ],
+    [
+      -5,
+      5
+    ]
+  ],
+  "alpha_deg": 12,
+  "speed": 1,
+  "chord": 1,
+  "density": 1,
+  "span": 0.1,
+  "area_ref": 0.1,
+  "nu": 0.001,
+  "re": 1000,
+  "dt": 0.001,
+  "steps": 1000,
+  "time": 1.0,
+  "max_courant": 0.8063799624748454,
+  "cl": 0.8460263679498383,
+  "cd": 0.22400796737026735,
+  "wall_seconds": 8.38,
+  "peak_rss_kib": 123352,
+  "timing_scope": "serial pimpleFoam process including field and load writes",
+  "sha256": {
+    "laminar-fields.npz": "b3436ce82d95c63485ebd2b0adff592134c984fc9a45877f35efdc7536ec546f",
+    "forces.csv": "d743409370c78bb811e9e0c0972e00a0343ce580037fd9948d44c4739c93e96b"
+  }
+}

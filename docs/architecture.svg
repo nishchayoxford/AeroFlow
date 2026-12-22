@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="625" viewBox="0 0 1040 625" font-family="DejaVu Sans,sans-serif" fill="#f8fafc">
+<title>AeroFlow | independent evidence paths</title>
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#24374a" stroke-width=".7"/></pattern>
+<marker id="tip" markerWidth="7" markerHeight="7" refX="7" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#a1bbd6"/></marker></defs>
+<rect width="1040" height="625" fill="#071527"/><rect width="1040" height="625" fill="url(#grid)"/>
+<text x="32" y="55" font-size="23" font-weight="bold" fill="#61dded">A   /   Solver verification and cross-comparison</text>
+<text x="32" y="465" font-size="23" font-weight="bold" fill="#6ee7b7">B   /   Experimental validation</text>
+<path id="mac-numpy" data-from="mac" data-to="numpy" d="M302 139H382"  fill="none" stroke="#a1bbd6" stroke-width="1.8" marker-end="url(#tip)"/>
+<path id="mac-cpp" data-from="mac" data-to="cpp" d="M302 139H342V249H382"  fill="none" stroke="#a1bbd6" stroke-width="1.8" marker-end="url(#tip)"/>
+<path id="mac-cuda" data-from="mac" data-to="cuda" d="M302 139H342V359H382" fill="none" stroke="#a1bbd6" stroke-width="1.8" marker-end="url(#tip)"/>
+<path id="numpy-compare" data-from="numpy" data-to="compare" d="M652 139H692V249H732"  fill="none" stroke="#a1bbd6" stroke-width="1.8" marker-end="url(#tip)"/>
+<path id="cpp-compare" data-from="cpp" data-to="compare" d="M652 249H732"  fill="none" stroke="#a1bbd6" stroke-width="1.8" marker-end="url(#tip)"/>
+<path id="cuda-compare" data-from="cuda" data-to="compare" d="M652 359H692V249H732" fill="none" stroke="#a1bbd6" stroke-width="1.8" marker-end="url(#tip)"/>
+<path id="foil-compare" data-from="foil" data-to="compare" d="M302 359H317V415H867V288"  fill="none" stroke="#a1bbd6" stroke-width="1.8" marker-end="url(#tip)"/>
+<path id="sst-error" data-from="sst" data-to="error" d="M167 578V600H867V578"  fill="none" stroke="#a1bbd6" stroke-width="1.8" marker-end="url(#tip)"/>
+<path id="tunnel-error" data-from="tunnel" data-to="error" d="M652 539H732"  fill="none" stroke="#a1bbd6" stroke-width="1.8" marker-end="url(#tip)"/>
+<g id="mac" data-x="32" data-y="100" data-width="270" data-height="78">
+<rect x="32" y="100" width="270" height="78" rx="8" stroke="#61dded" stroke-width="1.5" fill="#10283c"/>
+<text x="47" y="131" font-size="17" font-weight="bold">Shared MAC case</text>
+<text x="47" y="156" font-size="14" fill="#c3d6e6">Geometry · basis · initial state</text></g>
+<g id="numpy" data-x="382" data-y="100" data-width="270" data-height="78">
+<rect x="382" y="100" width="270" height="78" rx="8" stroke="#61dded" stroke-width="1.5" fill="#10283c"/>
+<text x="397" y="131" font-size="17" font-weight="bold">NumPy / SciPy</text>
+<text x="397" y="156" font-size="14" fill="#c3d6e6">Readable projection loop</text></g>
+<g id="cpp" data-x="382" data-y="210" data-width="270" data-height="78">
+<rect x="382" y="210" width="270" height="78" rx="8" stroke="#61dded" stroke-width="1.5" fill="#10283c"/>
+<text x="397" y="241" font-size="17" font-weight="bold">C++17 / OpenMP</text>
+<text x="397" y="266" font-size="14" fill="#c3d6e6">Point stencils + CBLAS</text></g>
+<g id="cuda" data-x="382" data-y="320" data-width="270" data-height="78">
+<rect x="382" y="320" width="270" height="78" rx="8" stroke="#fbbf24" stroke-width="1.5" fill="#10283c"/>
+<text x="397" y="351" font-size="17" font-weight="bold">CUDA / cuBLAS</text>
+<text x="397" y="376" font-size="14" fill="#c3d6e6">Tesla T4 · FP64 tested</text></g>
+<g id="foil" data-x="32" data-y="320" data-width="270" data-height="78">
+<rect x="32" y="320" width="270" height="78" rx="8" stroke="#61dded" stroke-width="1.5" fill="#10283c"/>
+<text x="47" y="351" font-size="17" font-weight="bold">OpenFOAM · laminar</text>
+<text x="47" y="376" font-size="14" fill="#c3d6e6">Independent fitted reference</text></g>
+<g id="compare" data-x="732" data-y="210" data-width="270" data-height="78">
+<rect x="732" y="210" width="270" height="78" rx="8" stroke="#61dded" stroke-width="1.5" fill="#10283c"/>
+<text x="747" y="241" font-size="17" font-weight="bold">Numerical comparison</text>
+<text x="747" y="266" font-size="14" fill="#c3d6e6">Errors · loads · timing</text></g>
+<g id="sst" data-x="32" data-y="500" data-width="270" data-height="78">
+<rect x="32" y="500" width="270" height="78" rx="8" stroke="#6ee7b7" stroke-width="1.5" fill="#10283c"/>
+<text x="47" y="531" font-size="17" font-weight="bold">OpenFOAM · SST</text>
+<text x="47" y="556" font-size="14" fill="#c3d6e6">C-grid · wall functions</text></g>
+<g id="tunnel" data-x="382" data-y="500" data-width="270" data-height="78">
+<rect x="382" y="500" width="270" height="78" rx="8" stroke="#6ee7b7" stroke-width="1.5" fill="#10283c"/>
+<text x="397" y="531" font-size="17" font-weight="bold">NASA TM 4074</text>
+<text x="397" y="556" font-size="14" fill="#c3d6e6">Table XI · tripped polar</text></g>
+<g id="error" data-x="732" data-y="500" data-width="270" data-height="78">
+<rect x="732" y="500" width="270" height="78" rx="8" stroke="#6ee7b7" stroke-width="1.5" fill="#10283c"/>
+<text x="747" y="531" font-size="17" font-weight="bold">Engineering assessment</text>
+<text x="747" y="556" font-size="14" fill="#c3d6e6">Settled points only</text></g>
+</svg>

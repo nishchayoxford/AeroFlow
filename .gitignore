@@ -1,0 +1,20 @@
+/runs/
+*.zip
+/build*/
+/.venv/
+/.uv-cache/
+/dist/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.so
+*.py[cod]
+# Profiler artifacts can contain environment variables. Keep aggregates only.
+*.nsys-rep
+*.qdrep
+*.sqlite*
+*.nsys-report
+*.qdstrm
+*.nsys-inject
